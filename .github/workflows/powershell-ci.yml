@@ -1,4 +1,4 @@
-﻿name: ps-ci
+name: ps-ci
 on:
   push:
     branches: [ main ]
@@ -16,7 +16,7 @@ jobs:
   lint:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Install PSScriptAnalyzer
         shell: pwsh
         run: |
