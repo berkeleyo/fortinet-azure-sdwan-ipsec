@@ -11,5 +11,5 @@ if (-not (Test-Path $PythonPath)) {
 }
 & $PythonPath -m pip install --upgrade pip
 & $PythonPath -m pip install mkdocs-material pymdown-extensions mkdocs-glightbox mkdocs-git-revision-date-localized-plugin
-.\.venv\Scripts\mkdocs.exe build --strict
-Write-Host "Site built to .\site" -ForegroundColor Green
+& $PythonPath -m mkdocs build --strict
+Write-Information "Site built to .\site" -InformationAction Continue

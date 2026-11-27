@@ -14,7 +14,7 @@ try {
   $sev = @("Warning","Error")
   if ($FailOnInformation) { $sev = @("Information","Warning","Error") }
   Invoke-ScriptAnalyzer -Path ".\scripts" -Recurse -Severity $sev
-  Write-Host "PSScriptAnalyzer completed." -ForegroundColor Green
+  Write-Information "PSScriptAnalyzer completed." -InformationAction Continue
 } catch {
   Write-Error $_
   exit 1
